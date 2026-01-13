@@ -1,0 +1,48 @@
+{
+    "project_info": {
+        "project_number": "953997392660",
+        "project_id": "dms-6172f",
+        "storage_bucket": "dms-6172f.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:953997392660:android:4a1b7cfbf8674d725be001",
+                "android_client_info": {
+                    "package_name": "com.example.dms"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyD9VXeIT6Bel57j3OSv0haLKUZ9EZNWA2I"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        },
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:953997392660:android:b2e9256ea3a6c53b5be001",
+                "android_client_info": {
+                    "package_name": "com.zealarc.beez_dms"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyD9VXeIT6Bel57j3OSv0haLKUZ9EZNWA2I"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}

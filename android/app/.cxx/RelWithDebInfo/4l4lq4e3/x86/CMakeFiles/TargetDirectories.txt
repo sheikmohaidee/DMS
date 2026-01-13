@@ -1,0 +1,2 @@
+/Users/nksheik/workspace/beez-apps/beez_dms/android/app/.cxx/RelWithDebInfo/4l4lq4e3/x86/CMakeFiles/rebuild_cache.dir
+/Users/nksheik/workspace/beez-apps/beez_dms/android/app/.cxx/RelWithDebInfo/4l4lq4e3/x86/CMakeFiles/edit_cache.dir
